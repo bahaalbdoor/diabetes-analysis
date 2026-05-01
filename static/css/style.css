@@ -1,0 +1,198 @@
+body {
+    direction: rtl;
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: #f4f7f6;
+    margin: 0;
+    padding: 0;
+  }
+  .header {
+    background: #20A8E0;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+  }
+  .tabs {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px;
+    background: #f4f7f6;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    background: #20A8E0;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .tab-btn.active {
+    background: #1a8ab8;
+  }
+  .content {
+    background: white;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    /*min-height: 400px;*/
+  }
+  .output {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    white-space: pre-wrap;
+    font-family: 'Consolas', monospace;
+    direction: rtl;
+    text-align: center;
+    /*max-height: 300px;*/
+    overflow-y: auto;
+    margin-top: 10px;
+  }
+  .plot-area {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+    min-height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .btn-group {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin: 10px 0;
+    flex-wrap: wrap;
+  }
+  .btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  .btn-primary { background: #20A8E0; color: white; }
+  .btn-success { background: #27ae60; color: white; }
+  .btn-secondary { background: #95a5a6; color: white; }
+  .hidden { display: none; }
+
+canvas {
+    max-width: 100%;
+    max-height: 400px;
+}
+
+/* تنسيق الجداول */
+.table {
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+}
+
+.table th {
+    background-color: #20A8E0;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 8px;
+    white-space: nowrap;
+}
+
+.table td {
+    text-align: center;
+    padding: 6px;
+    vertical-align: middle;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(32, 168, 224, 0.05);
+}
+
+.table-bordered {
+    border: 1px solid #dee2e6;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* تحسين عرض النص في منطقة المخرجات */
+.output {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    white-space: pre-wrap;
+    font-family: 'Consolas', monospace;
+    direction: rtl;
+    text-align: right;
+    overflow-y: auto;
+    margin-top: 10px;
+    border: 1px solid #dee2e6;
+}
+
+/* تنسيق جدول القيم المفقودة */
+.table-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.table-wrapper .table {
+    width: auto;
+    min-width: 400px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+}
+
+.table-wrapper .table th {
+    background-color: #20A8E0;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px 20px;
+    white-space: nowrap;
+}
+
+.table-wrapper .table td {
+    text-align: center;
+    padding: 10px 20px;
+    vertical-align: middle;
+    background: white;
+}
+
+.table-wrapper .table tbody tr:hover {
+    background-color: rgba(32, 168, 224, 0.1);
+}
+
+.table-wrapper .table-bordered {
+    border: 2px solid #20A8E0;
+}
+
+.table-wrapper .table-primary th {
+    background-color: #20A8E0 !important;
+    border-color: #1a8ab8 !important;
+}
+
+/* تحسين منطقة المخرجات */
+.output {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 5px;
+    white-space: pre-wrap;
+    font-family: 'Consolas', monospace;
+    direction: rtl;
+    text-align: right;
+    overflow-y: auto;
+    margin-top: 10px;
+    border: 1px solid #dee2e6;
+}
